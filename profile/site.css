@@ -1,0 +1,11 @@
+/* The personal site keeps its empty states outside the versioned theme. */
+.empty-notice {text-align:center;padding:clamp(34px,8vh,78px) 8px 26px}
+.empty-notice .icon {width:34px;height:34px;stroke-width:1.35;color:var(--blue)}
+.empty-notice h2 {font-weight:500;font-size:17px;color:var(--sub);margin:12px 0}
+.empty-notice p {font-size:14px;color:var(--dim);line-height:1.9}
+.empty-notice details {margin:auto;max-width:380px}
+.empty-notice summary {color:var(--blue);font-size:14px;justify-content:center;gap:10px;font-weight:500}
+.empty-notice summary:after {border-color:currentColor;width:6px;height:6px}
+.empty-notice details p {margin-top:10px;text-align:left}
+.empty-notice code {font-size:13px;color:var(--sub)}
+.cover:has(p:empty) {padding-bottom:33px}
