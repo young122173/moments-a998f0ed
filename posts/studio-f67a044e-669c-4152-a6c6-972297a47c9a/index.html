@@ -21,11 +21,12 @@
 <link rel="icon" href="/moments-a998f0ed/profile/avatar.jpg">
 
 <script>try{document.documentElement.dataset.mode=localStorage.getItem("moments-mode")||"auto"}catch{}</script>
-<link rel="stylesheet" href="/moments-a998f0ed/moments.min.7b20c4696150739c6c9586cd417c02e069a5ecf19c62000ef6994f00a1618e81.css">
+<link rel="stylesheet" href="/moments-a998f0ed/moments.min.339eadca15d8cf54aea606d38931b22888113840bb6116ecbf5685809509bc6f.css">
 <style>:root{--accent:#506d96;--dark-accent:#a1b9e4;--content:664px}
 </style>
 <link rel="stylesheet" href="/moments-a998f0ed/profile/site.css">
-<script defer src="/moments-a998f0ed/moments.min.5e8170d94cac9f6d9a84e1f46743827a713b401b5178dd52ef5d7bfb9b9fcc73.js"></script>
+<script defer src="/moments-a998f0ed/moments-calendar.js"></script>
+<script defer src="/moments-a998f0ed/moments.min.72c42a12eb0cb9ab9712a026ecf1a801d9751231758a01c1c3cd067860cb8f82.js"></script>
 
 
 
@@ -82,9 +83,38 @@
 
 
 </nav>
+
 <section id="archive" aria-label="时间轴" hidden>
-  <div></div>
+  
+    <div class="calendar" data-section="posts" data-day="2026-12-14" data-list-url="/moments-a998f0ed/posts/">
+      <div class="period">
+        <button type="button" aria-label="上个月"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-left"/></svg>
+</button>
+        <select aria-label="选择年份"></select>
+        <select aria-label="选择月份"></select>
+        <button type="button" aria-label="下个月"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-right"/></svg>
+</button>
+      </div>
+      <div class="weekdays" aria-hidden="true"></div>
+      <div class="days"></div>
+      <p class="record-count" aria-live="polite" data-format="本月记录了 # 天"></p>
+    </div>
+  
 </section>
+
+  
+  
+  
+  
+  
+  <section class="record-stats" hidden>
+    <div>
+      <a href="/moments-a998f0ed/"><b data-stat="momentsCount">0</b>碎碎念</a>
+      <a href="/moments-a998f0ed/posts/"><b data-stat="postsCount">0</b>博客</a>
+      <a href="/moments-a998f0ed/album/"><b data-stat="photos">0</b>照片</a>
+    </div>
+    <p class="record-count" data-format="已记录生活 # 天">已记录生活 0 天</p>
+  </section>
 
 <div class="tools">
   <button data-mode-switch aria-label="跟随系统"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-moon"/></svg>
@@ -100,6 +130,8 @@
 </a>
       
       <strong>博客</strong>
+      <button data-open="drawer" aria-label="菜单"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-menu"/></svg>
+</button>
       <button data-open="search" aria-label="搜索"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-search"/></svg>
 </button>
     </div>
